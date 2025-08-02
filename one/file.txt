@@ -1,0 +1,12 @@
+I am a file that is used to fix the bug.
+
+another bug fix in file.
+one more bug detected and fixed
+fourth bug fixed
+fifth bug detected and fixed.
+
+sixth bug fixed.
+
+another change made for pink mode.
+
+another fix message made for purple mode.
